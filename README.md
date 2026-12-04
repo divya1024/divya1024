@@ -86,11 +86,7 @@ Exploring an AI-powered wallet security application with transaction access cont
 **Technologies:** React, TypeScript, AI APIs, WalletConnect and Ethereum.
 
 ### 🍽️ Restaurant Management Application
-## 🐍 Contribution Activity
 
-![GitHub Contribution Snake](https://raw.githubusercontent.com/divya1024/divya1024/output/github-contribution-grid-snake.svg)
-
-A full-stack restaurant application featuring menu management, cart functionality and Stripe payment integration.
 
 **Technologies:** React, JavaScript, REST APIs and Stripe.
 
@@ -98,4 +94,16 @@ A full-stack restaurant application featuring menu management, cart functionalit
 
 A collaborative application designed to help students manage and share expenses.
 
+## 🐍 Contribution Activity
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/divya1024/divya1024/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/divya1024/divya1024/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution Snake"
+      src="https://raw.githubusercontent.com/divya1024/divya1024/output/github-contribution-grid-snake.svg"
+      width="100%" />
+  </picture>
+</p>
